@@ -154,7 +154,7 @@ export const projects: Project[] = [
     role: 'Pengembang',
     stack: ['Node.js', 'Express 5', 'SQLite', 'Gemini API', 'Vanilla JS'],
     status: 'repo',
-    featured: false,
+    featured: true,
     repoUrl: gh('technova-ecommerce'),
   },
   {
@@ -166,7 +166,7 @@ export const projects: Project[] = [
     role: 'Pengembang',
     stack: ['Node.js', 'Express', 'Vanilla JS', 'Gemini API'],
     status: 'repo',
-    featured: false,
+    featured: true,
     repoUrl: gh('mulai-bot-gratiz'),
   },
   {
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     role: 'Pengembang',
     stack: ['React', 'Vite', 'Express', 'MariaDB', 'Leaflet'],
     status: 'repo',
-    featured: false,
+    featured: true,
     repoUrl: gh('kecaknik-food'),
   },
   {
@@ -190,7 +190,7 @@ export const projects: Project[] = [
     role: 'Penulis skripsi dan pengembang',
     stack: ['PHP', 'MySQL', 'Bootstrap', 'jQuery', 'Highcharts'],
     status: 'private',
-    featured: false,
+    featured: true,
   },
   {
     slug: 'berkah-mobilindo',
@@ -201,7 +201,7 @@ export const projects: Project[] = [
     role: 'Pengembang freelance',
     stack: ['Next.js', 'JavaScript', 'MariaDB'],
     status: 'private',
-    featured: false,
+    featured: true,
     note: 'Proyek klien: kode dan tampilan tidak dipublikasikan.',
   },
 ]
