@@ -135,15 +135,15 @@ export const projects: Project[] = [
       'Alur status pesanan, validasi input, dan pengelolaan meja secara transaksional.',
       'Pembatalan booking yang tidak hadir, penyelesaian pesanan, dan pengosongan meja otomatis.',
     ],
-    steps: [
+        steps: [
       'Klik tombol "Hidupkan server demo" di bagian Tautan. Server gratis tidur bila lama tidak dipakai, jadi butuh sekitar 30 sampai 90 detik untuk bangun.',
       'Tunggu sampai muncul tulisan "Server siap", lalu klik "Buka demo". Aplikasi pelanggan terbuka di tab baru. Tidak perlu login.',
-      'Pesan makanan: klik e-Order di menu atas, tambahkan beberapa menu, lalu pilih "Ambil". Isi nama dan nomor HP (9 sampai 15 angka), pilih QRIS, dan tunggu simulasi pembayaran selesai (tidak ada uang yang diproses).',
-      'Buka aplikasi kasir di tab lain: https://[URL-KASIR-APP]. Di tab Pesanan, tekan Proses, Siap Diambil, lalu Sudah Diambil. Kembali ke aplikasi pelanggan dan buka "Status pesanan" untuk melihat statusnya ikut berubah (diperbarui tiap 5 detik).',
-      'Pesan meja: buka "Book table", pilih tanggal Besok, jam, jumlah tamu, dan meja di denah, isi data, lalu bayar DP lewat simulasi QRIS. Di aplikasi kasir, buka tab Booking untuk melihat bookingnya dan tekan "Customer datang".',
-      'Coba juga pilihan "Antar": tandai lokasi di peta, lalu di kasir tekan Proses dan Kirim Pesanan. Halaman status menampilkan kurir bergerak di peta.',
+      'Lihat daftar menu di Home, lalu klik e-Order di menu atas. Tambahkan beberapa menu ke keranjang.',
+      'Pilih "Ambil", isi nama dan nomor HP (9 sampai 15 angka), pilih QRIS, dan tunggu simulasi pembayaran selesai. Tidak ada uang yang diproses.',
+      'Buka "Status pesanan" untuk melihat pesananmu. Status pesanan diubah oleh aplikasi kasir, yang tidak dibuka untuk umum pada demo ini.',
+      'Coba juga "Book table": pilih tanggal Besok, jam, jumlah tamu, dan meja di denah, isi data, lalu bayar DP lewat simulasi QRIS.',
     ],
-    note: 'Data uji simulasi. Pembayaran hanya simulasi. Aplikasi kasir pada demo ini tidak memakai login.',
+    note: 'Data uji simulasi. Pembayaran hanya simulasi. Aplikasi kasir tidak dibuka untuk umum pada demo ini, jadi status pesanan tidak berubah.',
   },
   {
     slug: 'technova-ecommerce',
