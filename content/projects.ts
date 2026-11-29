@@ -104,12 +104,18 @@ export const projects: Project[] = [
     status: 'repo',
     featured: true,
     cover: '/projects/WF.png',
+    demoUrl: 'https://wonderfool-one.vercel.app',
     highlights: [
       'Beranda, katalog produk, dan keranjang dengan pilihan ukuran; isi keranjang tersimpan di browser (Zustand).',
       'Keranjang otomatis menjadi pesan WhatsApp berisi item, ukuran, dan total.',
       'Animasi scroll dan transisi halaman dengan GSAP dan Lenis, mengikuti sistem desain sendiri (token warna, font, spasi).',
     ],
-    note: 'Brand belum dirilis.',
+    steps: [
+      'Klik "Buka demo". Website terbuka di tab baru, tidak perlu login.',
+      'Buka katalog, pilih produk dan ukuran, lalu tambahkan ke keranjang.',
+      'Buka keranjang dan klik tombol pesan. Isi keranjang otomatis menjadi pesan WhatsApp berisi item, ukuran, dan total.',
+    ],
+    note: 'Brand belum dirilis. Repositori privat, kode tidak dipublikasikan.',
   },
     {
     slug: 'warkopolo',
