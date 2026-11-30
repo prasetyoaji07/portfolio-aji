@@ -78,11 +78,16 @@ export const projects: Project[] = [
     cover: '/projects/maintenance.png',
     featured: true,
     repoUrl: gh('maintenance-system'),
-    highlights: [
-      'Login JWT dengan hak akses per peran.',
-      'Alur tiket multitahap: laporan via QR, surat TTD Foreman dan SPV, penugasan mekanik, persetujuan part.',
-      'Jadwal preventive maintenance otomatis, QR per mesin, dashboard MTTR dan downtime, laporan bulanan.',
-      'Prediksi kebutuhan part dengan Weighted Moving Average dan backtest.',
+        apiHealthUrl:
+      'https://maintenance-system-1b594.containers.snapdeploy.app/api/health',
+    demoUrl: 'https://maintenance-system-xi.vercel.app',
+    steps: [
+      'Klik tombol "Hidupkan server demo" di bagian Tautan. Server gratis tidur bila lama tidak dipakai, jadi butuh sekitar 30 sampai 90 detik untuk bangun.',
+      'Tunggu sampai muncul tulisan "Server siap", lalu klik "Buka demo". Halaman login terbuka di tab baru.',
+      'Login sebagai Leader Divisi A (leader@divisia.com / Divisi#2026), buka Lapor Kerusakan, pilih mesin, isi keluhan, kirim laporan, lalu teruskan ke Installer lewat menu Alur Divisi.',
+      'Keluar, login Installer (installer@divisia.com / Divisi#2026), buka Alur Divisi, isi hasil pemeriksaan, klik Minta Tanda Tangan.',
+      'Tanda tangani surat sebagai Foreman (foreman@divisia.com / Divisi#2026) dan SPV Divisi (spv@divisia.com / Divisi#2026) lewat menu TTD Surat.',
+      'Login SPV Maintenance (flick@supervisor.com / Supervisor#2026) untuk menugaskan mekanik, melihat Dashboard, Prediksi, dan Analisis Mesin. Akun mekanik: pedri@teknisi.com / Teknisi#2026.',
     ],
     note: 'Data uji simulasi.',
   },
