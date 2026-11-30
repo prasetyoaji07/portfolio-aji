@@ -6,7 +6,7 @@ export type Project = {
   description?: string
   role: string
   stack: string[]
-  status: 'live' | 'repo' | 'private' | 'coming-soon'
+  status: 'live' | 'repo' | 'private' | 'private-repo' | 'coming-soon'
   featured: boolean
   repoUrl?: string
   demoUrl?: string
@@ -106,7 +106,7 @@ export const projects: Project[] = [
       'Zustand',
       'React 19',
     ],
-    status: 'repo',
+    status: 'private-repo',
     featured: true,
     cover: '/projects/WF.png',
     demoUrl: 'https://wonderfool-one.vercel.app',
@@ -243,8 +243,8 @@ export const copy = {
   },
 }
 
-// Hanya status yang perlu label; proyek dengan repositori publik tidak.
 export const statusLabel: Partial<Record<Project['status'], string>> = {
   private: 'Proyek privat',
+  'private-repo': 'Repositori privat',
   'coming-soon': 'Segera hadir',
 }

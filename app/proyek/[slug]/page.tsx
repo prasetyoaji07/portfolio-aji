@@ -38,7 +38,7 @@ export default async function ProjectPage({ params }: Props) {
   const p = featured[i]
   const next = featured[(i + 1) % featured.length]
   // BR-03: proyek privat atau segera hadir hanya menampilkan deskripsi umum.
-  const open = p.status === 'repo' || p.status === 'live'
+  const open = p.status === 'repo' || p.status === 'live' || p.status === 'private-repo'
 
   return (
     <main id="konten" className="wrap py-14 min-[900px]:py-20">
