@@ -15,7 +15,11 @@ export default function ProjectCard({
   compact?: boolean
 }) {
   const label = statusLabel[p.status]
-  const cover = p.cover && (p.status === 'repo' || p.status === 'live') ? p.cover : null
+  const cover =
+  p.cover &&
+  (p.status === 'repo' || p.status === 'live' || p.status === 'private-repo')
+    ? p.cover
+    : null
 
   return (
     <article
