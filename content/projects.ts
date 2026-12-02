@@ -81,6 +81,12 @@ export const projects: Project[] = [
         apiHealthUrl:
       'https://maintenance-system-1b594.containers.snapdeploy.app/api/health',
     demoUrl: 'https://maintenance-system-xi.vercel.app',
+    highlights: [
+      'Login JWT dengan hak akses per peran.',
+      'Alur tiket multitahap: laporan via QR, surat TTD Foreman dan SPV, penugasan mekanik, persetujuan part.',
+      'Jadwal preventive maintenance otomatis, QR per mesin, dashboard MTTR dan downtime, laporan bulanan.',
+      'Prediksi kebutuhan part dengan Weighted Moving Average dan backtest.',
+    ],
     steps: [
       'Klik tombol "Hidupkan server demo" di bagian Tautan. Server gratis tidur bila lama tidak dipakai, jadi butuh sekitar 30 sampai 90 detik untuk bangun.',
       'Tunggu sampai muncul tulisan "Server siap", lalu klik "Buka demo". Halaman login terbuka di tab baru.',
